@@ -1,0 +1,17 @@
+Subject: Friendly reminder: $count_phrase due on $oldest_due
+$greeting
+
+This is a courtesy reminder that the following $invoice_word from $company $will_be due soon:
+
+$invoice_lines
+
+Total: $total
+
+If payment is already on its way, thank you, and please disregard this note. $payment_instructions
+
+If anything on the $invoice_word looks wrong, just reply and we will sort it out.
+
+Kind regards,
+$sender_name
+$company
+$sender_email | $sender_phone

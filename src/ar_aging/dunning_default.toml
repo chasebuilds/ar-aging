@@ -1,0 +1,56 @@
+# Dunning rules for ar-aging. Drafts only: nothing is ever sent.
+# Offsets are days relative to the invoice due date (negative = before it is due).
+
+[sender]
+company = "Example Supply Co."
+name = "Accounts Receivable"
+email = "ar@example.com"
+phone = "555-0100"
+payment_instructions = "You can pay by bank transfer or by check. Please quote the invoice number so we can apply it correctly."
+
+[schedule]
+horizon_days = 45  # how far ahead the follow-up calendar looks
+
+[[stage]]
+key = "before_due"
+name = "Courtesy reminder"
+offset_days = -5
+template = "before_due"
+
+[[stage]]
+key = "overdue_7"
+name = "First overdue reminder"
+offset_days = 7
+template = "overdue_first"
+
+[[stage]]
+key = "overdue_21"
+name = "Second overdue reminder"
+offset_days = 21
+template = "overdue_second"
+
+[[stage]]
+key = "overdue_45"
+name = "Third reminder and phone call"
+offset_days = 45
+template = "overdue_third"
+escalate = true
+
+[[stage]]
+key = "final"
+name = "Final notice"
+offset_days = 60
+template = "final_notice"
+escalate = true
+
+[escalation]
+min_balance = 2500.00  # escalate stages only flag a call when the customer owes at least this much
+action = "Owner phones the customer's accounts payable contact and records the outcome."
+final_action = "Review the account. Consider pausing new orders on credit, and get professional advice before any further step."
+
+[hold]
+# Never draft for these. Use it for disputes being worked, payment plans, or key relationships.
+customers = []
+invoices = []
+disputed = true       # hold every invoice flagged as disputed
+min_balance = 10.00   # skip balances below this

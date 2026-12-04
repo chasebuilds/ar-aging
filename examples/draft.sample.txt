@@ -1,0 +1,25 @@
+DRAFT - NOT SENT. Review and edit before use. Delete this header block before sending.
+Prepared: 2026-11-30  Stage: Second overdue reminder  Balance: $3,227.40
+------------------------------------------------------------------------
+To: copper-kettle-cafe@example.com
+Subject: Second reminder: $3,227.40 past due
+
+Hello Copper Kettle Cafe accounts payable team,
+
+We wrote recently about the invoices below, and we have not yet received payment:
+
+  INV-10602    issued 2026-10-10  due 2026-10-25  36 days past due      $1,030.41
+  INV-10610    issued 2026-10-17  due 2026-11-01  29 days past due        $171.26
+  INV-10634    issued 2026-11-10  due 2026-11-25  5 days past due       $1,058.03
+  INV-10642    issued 2026-11-20  due 2026-12-05  due in 5 days           $967.70
+
+Total outstanding: $3,227.40 (oldest due 2026-10-25)
+
+Could you let us know when we can expect payment? If there is a problem with an invoice, or if spreading the balance over a few payments would help, please reply and we will work with you.
+
+You can pay by bank transfer or by check. Please quote the invoice number so we can apply it correctly.
+
+Thank you,
+Accounts Receivable
+Example Supply Co.
+ar@example.com | 555-0100

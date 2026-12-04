@@ -1,0 +1,24 @@
+# Python caches and builds
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Run outputs
+/out/
+/data/
+*.npz
+
+# Working notes
+HANDOFF.md
+NOTES.md
+task_plan.md
+findings.md
+progress.md
+.claude/

@@ -1,0 +1,17 @@
+Subject: Second reminder: $total past due
+$greeting
+
+We wrote recently about the $invoice_word below, and we have not yet received payment:
+
+$invoice_lines
+
+Total outstanding: $total (oldest due $oldest_due)
+
+Could you let us know when we can expect payment? If there is a problem with an invoice, or if spreading the balance over a few payments would help, please reply and we will work with you.
+
+$payment_instructions
+
+Thank you,
+$sender_name
+$company
+$sender_email | $sender_phone

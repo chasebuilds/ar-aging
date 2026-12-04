@@ -1,0 +1,17 @@
+Subject: Account past due: $total outstanding
+$greeting
+
+The balance below is now well past its due date, and we would like to resolve it with you:
+
+$invoice_lines
+
+Total outstanding: $total (oldest due $oldest_due)
+
+Please arrange payment, or contact us by $reply_by to agree a payment date or a plan. We would much rather talk this through than let it run on, and we will call your accounts payable team in the next few days if we have not heard from you.
+
+$payment_instructions
+
+Thank you,
+$sender_name
+$company
+$sender_email | $sender_phone

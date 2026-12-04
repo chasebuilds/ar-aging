@@ -1,0 +1,15 @@
+Subject: Payment reminder: $count_phrase past due
+$greeting
+
+Our records show the following $invoice_word as unpaid. This may simply have been missed, so here are the details:
+
+$invoice_lines
+
+Total outstanding: $total
+
+$payment_instructions If you have already sent payment, thank you, and please let us know the date and amount so we can match it.
+
+Kind regards,
+$sender_name
+$company
+$sender_email | $sender_phone

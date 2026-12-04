@@ -1,0 +1,40 @@
+Date,Num,Customer,Due Date,Amount,Open Balance,Status
+06/05/2026,INV-10501,Clearwater Cleaning,07/05/2026,236.74,0.00,Paid
+06/06/2026,INV-10502,Clearwater Cleaning,07/06/2026,"1,053.39",0.00,Paid
+06/06/2026,INV-10503,Red Brick Hardware,07/06/2026,"1,576.48",0.00,Paid
+06/07/2026,INV-10504,Harbor Light Marine,07/07/2026,"2,375.12",0.00,Paid
+06/07/2026,INV-10505,Red Brick Hardware,07/07/2026,"1,339.17",0.00,Paid
+06/08/2026,INV-10506,Summit Freight Lines,07/08/2026,"3,838.46",0.00,Paid
+06/09/2026,INV-10507,Copper Kettle Cafe,06/24/2026,718.93,0.00,Paid
+06/09/2026,INV-10508,Granite Ridge Builders,07/09/2026,"6,303.79",0.00,Paid
+06/09/2026,INV-10509,Granite Ridge Builders,07/09/2026,"11,095.09",0.00,Paid
+06/10/2026,INV-10510,Copper Kettle Cafe,06/25/2026,361.00,0.00,Paid
+06/10/2026,INV-10511,Summit Freight Lines,07/10/2026,"4,210.52",0.00,Paid
+06/11/2026,INV-10512,Pine Valley Landscaping,07/11/2026,"1,445.35",0.00,Paid
+06/12/2026,INV-10513,Pine Valley Landscaping,07/12/2026,"1,382.70",0.00,Paid
+06/13/2026,INV-10514,Copper Kettle Cafe,06/28/2026,593.45,0.00,Paid
+06/16/2026,INV-10515,Blue Harbor Bakery,07/16/2026,694.95,0.00,Paid
+06/19/2026,INV-10516,Red Brick Hardware,07/19/2026,867.47,0.00,Paid
+06/21/2026,INV-10517,Clearwater Cleaning,07/21/2026,"1,576.90",0.00,Paid
+06/21/2026,INV-10518,Lakeside Florist,07/21/2026,231.43,0.00,Paid
+06/23/2026,INV-10519,Harbor Light Marine,07/23/2026,"2,399.73",0.00,Paid
+06/25/2026,INV-10520,Oak Lane Print Shop,07/25/2026,"1,114.70",0.00,Paid
+06/26/2026,INV-10521,Red Brick Hardware,07/26/2026,"1,054.45",0.00,Paid
+06/27/2026,INV-10522,Pine Valley Landscaping,07/27/2026,"3,999.00",0.00,Paid
+06/27/2026,INV-10523,Summit Freight Lines,07/27/2026,"3,781.35",0.00,Paid
+06/28/2026,INV-10524,Blue Harbor Bakery,07/28/2026,553.35,0.00,Paid
+06/28/2026,INV-10525,Lakeside Florist,07/28/2026,476.29,0.00,Paid
+07/01/2026,INV-10526,Clearwater Cleaning,07/31/2026,759.87,0.00,Paid
+07/01/2026,INV-10527,Summit Freight Lines,07/31/2026,"1,606.88","1,606.88",Open
+07/03/2026,INV-10528,Granite Ridge Builders,08/02/2026,"3,852.83",0.00,Paid
+07/03/2026,INV-10529,Granite Ridge Builders,08/02/2026,"5,149.11",0.00,Paid
+07/03/2026,INV-10530,Granite Ridge Builders,08/02/2026,"5,646.23",0.00,Paid
+07/04/2026,INV-10531,Blue Harbor Bakery,08/03/2026,410.93,0.00,Paid
+07/04/2026,INV-10532,Lakeside Florist,08/03/2026,240.01,0.00,Paid
+07/04/2026,INV-10533,Summit Freight Lines,08/03/2026,"1,957.37",0.00,Paid
+07/05/2026,INV-10534,Red Brick Hardware,08/04/2026,798.61,0.00,Paid
+07/07/2026,INV-10535,Silver Fern Studio,07/22/2026,223.16,0.00,Paid
+07/08/2026,INV-10536,Lakeside Florist,08/07/2026,505.46,0.00,Paid
+07/08/2026,INV-10537,Red Brick Hardware,08/07/2026,"5,272.35",0.00,Paid
+07/09/2026,INV-10538,Granite Ridge Builders,08/08/2026,"9,887.62",0.00,Paid
+07/09/2026,INV-10539,Lakeside Florist,08/08/2026,506.57,0.00,Paid

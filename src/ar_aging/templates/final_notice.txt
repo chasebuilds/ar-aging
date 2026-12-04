@@ -1,0 +1,19 @@
+Subject: Final notice: $total past due
+$greeting
+
+Despite our earlier reminders, the following $invoice_word $remains unpaid:
+
+$invoice_lines
+
+Total outstanding: $total (oldest due $oldest_due)
+
+Please pay the balance or contact us by $reply_by. If we do not hear from you by then, we will need to review the account, which may mean pausing new orders on credit until the balance is settled.
+
+We value working with you and would prefer to agree a way forward together. If there is a reason the balance has not been paid, please tell us.
+
+$payment_instructions
+
+Sincerely,
+$sender_name
+$company
+$sender_email | $sender_phone

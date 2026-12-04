@@ -1,0 +1,59 @@
+Example Supply Co.
+A/R Aging Detail
+"As of November 30, 2026"
+
+,Date,Transaction Type,Num,Customer,Due Date,Amount,Open Balance
+Current
+,11/12/2026,Invoice,INV-10636,Blue Harbor Bakery,12/12/2026,424.99,424.99
+,11/20/2026,Invoice,INV-10641,Blue Harbor Bakery,12/20/2026,652.20,652.20
+,11/27/2026,Invoice,INV-10651,Blue Harbor Bakery,12/27/2026,"1,125.40","1,125.40"
+,11/14/2026,Invoice,INV-10638,Clearwater Cleaning,12/14/2026,655.56,655.56
+,11/21/2026,Invoice,INV-10643,Clearwater Cleaning,12/21/2026,629.71,629.71
+,11/28/2026,Invoice,INV-10653,Clearwater Cleaning,12/28/2026,841.83,841.83
+,11/20/2026,Invoice,INV-10642,Copper Kettle Cafe,12/05/2026,967.70,967.70
+,11/02/2026,Invoice,INV-10626,Granite Ridge Builders,12/02/2026,"8,055.98","8,055.98"
+,11/08/2026,Invoice,INV-10632,Granite Ridge Builders,12/08/2026,"15,601.28","15,601.28"
+,11/09/2026,Invoice,INV-10633,Granite Ridge Builders,12/09/2026,"3,315.53","3,315.53"
+,11/23/2026,Invoice,INV-10646,Granite Ridge Builders,12/23/2026,"7,360.02","7,360.02"
+,11/07/2026,Invoice,INV-10631,Maple Street Dental,12/07/2026,816.10,816.10
+,06/25/2026,Payment,PMT-20533,Maple Street Dental,,-915.20,-45.67
+,11/23/2026,Invoice,INV-10647,Oak Lane Print Shop,12/23/2026,"1,444.63","1,444.63"
+,11/25/2026,Invoice,INV-10648,Oak Lane Print Shop,12/25/2026,"1,832.35","1,832.35"
+,11/26/2026,Invoice,INV-10650,Oak Lane Print Shop,12/26/2026,"2,492.29","2,492.29"
+,11/27/2026,Invoice,INV-10652,Oak Lane Print Shop,12/27/2026,634.54,634.54
+,05/19/2026,Payment,PMT-20495,Oak Lane Print Shop,,"-3,584.58","-1,237.93"
+,11/12/2026,Invoice,INV-10637,Pine Valley Landscaping,12/12/2026,"1,010.51","1,010.51"
+,11/18/2026,Invoice,INV-10639,Pine Valley Landscaping,12/18/2026,"3,643.43","3,643.43"
+,11/21/2026,Invoice,INV-10644,Pine Valley Landscaping,12/21/2026,"2,843.34","2,843.34"
+,11/19/2026,Invoice,INV-10640,Red Brick Hardware,12/19/2026,871.64,871.64
+,11/25/2026,Invoice,INV-10649,Red Brick Hardware,12/25/2026,"1,039.50","1,039.50"
+,09/01/2026,Payment,PMT-20596,Silver Fern Studio,,-223.16,-15.65
+,11/06/2026,Invoice,INV-10629,Summit Freight Lines,12/06/2026,"2,327.54","2,327.54"
+,11/10/2026,Invoice,INV-10635,Summit Freight Lines,12/10/2026,"3,841.31","3,841.31"
+,11/22/2026,Invoice,INV-10645,Summit Freight Lines,12/22/2026,"2,090.01","2,090.01"
+Total for Current,,,,,,,"63,218.14"
+1 - 30 days past due
+,10/17/2026,Invoice,INV-10610,Copper Kettle Cafe,11/01/2026,320.95,171.26
+,11/10/2026,Invoice,INV-10634,Copper Kettle Cafe,11/25/2026,"1,058.03","1,058.03"
+,10/23/2026,Invoice,INV-10618,Harbor Light Marine,11/22/2026,"1,985.69","1,985.69"
+,10/02/2026,Invoice,INV-10599,Red Brick Hardware,11/01/2026,946.43,946.43
+,10/10/2026,Invoice,INV-10603,Summit Freight Lines,11/09/2026,"3,427.47","3,427.47"
+,10/16/2026,Invoice,INV-10608,Summit Freight Lines,11/15/2026,"3,270.44","3,270.44"
+,10/18/2026,Invoice,INV-10612,Summit Freight Lines,11/17/2026,"1,960.04","1,960.04"
+,10/20/2026,Invoice,INV-10615,Summit Freight Lines,11/19/2026,"5,226.70","5,226.70"
+,10/26/2026,Invoice,INV-10622,Summit Freight Lines,11/25/2026,"3,251.38","3,251.38"
+Total for 1 - 30 days past due,,,,,,,"21,297.44"
+31 - 60 days past due
+,10/10/2026,Invoice,INV-10602,Copper Kettle Cafe,10/25/2026,"2,040.69","1,030.41"
+,09/27/2026,Invoice,INV-10596,Oak Lane Print Shop,10/27/2026,"1,664.65","1,664.65"
+,09/11/2026,Invoice,INV-10588,Red Brick Hardware,10/11/2026,854.92,854.92
+Total for 31 - 60 days past due,,,,,,,"3,549.98"
+61 - 90 days past due
+,08/20/2026,Invoice,INV-10571,Harbor Light Marine,09/19/2026,"5,040.63","5,040.63"
+,08/05/2026,Invoice,INV-10559,Summit Freight Lines,09/04/2026,"19,399.22","19,399.22"
+Total for 61 - 90 days past due,,,,,,,"24,439.85"
+91 or more days past due
+,08/24/2025,Invoice,INV-10244,Oak Lane Print Shop,09/23/2025,"1,621.29","1,237.93"
+,07/01/2026,Invoice,INV-10527,Summit Freight Lines,07/31/2026,"1,606.88","1,606.88"
+Total for 91 or more days past due,,,,,,,"2,844.81"
+TOTAL,,,,,,,"115,350.22"

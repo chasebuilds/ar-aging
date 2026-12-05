@@ -207,6 +207,7 @@ The tests cover payment application (partials, overpayments, credit memos, refer
 ## Related projects
 
 - [ap-match](https://github.com/chasebuilds/ap-match): accounts payable side, three-way match, duplicate invoices and vendor checks.
+- [cash-forecast](https://github.com/chasebuilds/cash-forecast): 13-week direct cash flow forecast
 
 ## License
 

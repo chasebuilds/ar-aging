@@ -204,6 +204,10 @@ The tests cover payment application (partials, overpayments, credit memos, refer
 - **Disputes come from a flag.** An invoice is treated as disputed if its export says so; the tool does not detect disputes.
 - **Not legal or accounting advice.** The drafts are a starting point. Collection rules vary by place and situation.
 
+## Related projects
+
+- [ap-match](https://github.com/chasebuilds/ap-match): accounts payable side, three-way match, duplicate invoices and vendor checks.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
